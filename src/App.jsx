@@ -5,7 +5,7 @@ import heroImg from "./assets/hero.png";
 import reactLogo from "./assets/react.svg";
 import viteLogo from "./assets/vite.svg";
 import "./App.css";
-import Layout from "./layout/index";
+import Layout from "./layout/Index";
 import Signup from "./pages/Signup";
 import LoginPage from "./pages/LoginPage";
 import HomePage from "./pages/HomePage";
